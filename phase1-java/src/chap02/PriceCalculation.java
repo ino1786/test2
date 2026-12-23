@@ -7,7 +7,7 @@ public class PriceCalculation {
 		int price = 550;
 		int pieces = 5;
 		double weight = 1.5;
-		int 合計金額 = 2750;
+		int 合計金額 = price * pieces;
 		
 		System.out.println ("商品名:" + name);
 		System.out.println ("合計金額:" + price * pieces + "円");
